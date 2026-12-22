@@ -1,0 +1,15 @@
+{
+  "hash": "02b8dce5",
+  "configHash": "d64fa890",
+  "lockfileHash": "83efcea4",
+  "browserHash": "a51838c5",
+  "optimized": {
+    "axios": {
+      "src": "../../node_modules/axios/index.js",
+      "file": "axios.js",
+      "fileHash": "1f39421c",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}

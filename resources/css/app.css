@@ -1,0 +1,41 @@
+@import url('https://fonts.bunny.net/css?family=inter:400,500,600,700&display=swap');
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source "../views/**/*.blade.php";
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    /* Greys one step darker than Tailwind's defaults: the light greys used for hints, labels and borders were hard to read.
+       To go back to the originals, delete these lines. */
+    --color-slate-200: #d3dbe6;   /* borders, dividers */
+    --color-slate-300: #a3b0c2;   /* dashed borders, placeholders, disabled */
+    --color-slate-400: #64748b;   /* hints and small labels (was #94a3b8) */
+    --color-slate-500: #4a5568;   /* secondary text (was #64748b) */
+    --color-slate-600: #374151;   /* body text on cards (was #475569) */
+
+    /* Larger text: each standard size is about 1px bigger than Tailwind's default.
+       To go back to the originals, delete these lines and the "Tiny text" block below. */
+    --text-xs: 0.8125rem;          /* 13px (was 12px) */
+    --text-xs--line-height: 1.25rem;
+    --text-sm: 0.9375rem;          /* 15px (was 14px) */
+    --text-sm--line-height: 1.4rem;
+    --text-base: 1.0625rem;        /* 17px (was 16px) */
+    --text-lg: 1.1875rem;          /* 19px (was 18px) */
+    --text-xl: 1.3125rem;          /* 21px (was 20px) */
+}
+
+/* Tiny text: the pixel sizes used for hints, badges and captions */
+.text-\[8px\]  { font-size: 10px; }
+.text-\[9px\]  { font-size: 11px; }
+.text-\[10px\] { font-size: 12px; }
+.text-\[11px\] { font-size: 13px; }
+.text-\[12px\] { font-size: 13.5px; }
+
+/* Tables and badges never wrap: headings, pills and status labels stay on one line */
+th, .rounded-full { white-space: nowrap; }
